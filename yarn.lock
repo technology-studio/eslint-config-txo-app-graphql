@@ -3112,14 +3112,14 @@ eslint-config-love@^120.0.0:
     eslint-plugin-promise "^7.0.0"
     typescript-eslint "^8.32.0"
 
-eslint-config-txo-package-typescript@^1.0.123:
-  version "1.0.123"
-  resolved "https://registry.yarnpkg.com/eslint-config-txo-package-typescript/-/eslint-config-txo-package-typescript-1.0.123.tgz#3faa70c7eb65c89997b8c730e658ffd7a505644c"
-  integrity sha512-904zuyQqnPQojzNN5iFCub/LDVAkuR3+HBPXFTeqE6lRJgiz90vv5wKPnFNQKRbvd3NgTbWQ5hNQv6MUNDQfMA==
+eslint-config-txo-package-typescript@^1.0.124:
+  version "1.0.125"
+  resolved "https://registry.yarnpkg.com/eslint-config-txo-package-typescript/-/eslint-config-txo-package-typescript-1.0.125.tgz#c6086711d80b0b7bae977e93c04ed97f7118ef8d"
+  integrity sha512-UfalQEUTf6KPrHCOw7qX4PAm86EKLIrSymvgAfpmDZ9fcSoq1IWYOKfif/jNohDRY+H24vYm/kOcQ8PqMuYyqg==
   dependencies:
-    eslint-config-txo-typescript "^7.4.118"
+    eslint-config-txo-typescript "^7.4.120"
 
-eslint-config-txo-typescript@^7.4.118, eslint-config-txo-typescript@^7.4.120:
+eslint-config-txo-typescript@^7.4.120:
   version "7.4.120"
   resolved "https://registry.yarnpkg.com/eslint-config-txo-typescript/-/eslint-config-txo-typescript-7.4.120.tgz#423742e96bfb2ff03eb2f2e0b657d9bb1f764e81"
   integrity sha512-4RjMfdwvR7IeaRQpbtYNfTvRe/XupKpVkRSFp2+k75X06SM0C+dsLe/eQpzUk/s7EVVKVoyJX8s9Rt1VUBqVHA==
